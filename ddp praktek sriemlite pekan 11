@@ -1,0 +1,20 @@
+
+import streamlit as st
+
+st.title('FROM DATA DIRI')
+st.write('SILAHKAN ISI DATA ANDA')
+st.write('MADE BY FADLA')
+
+import streamlit as st
+
+with st.form("form_data_diri"):
+    nama = st.text_input("Nama")
+    umur = st.text_input("Umur")
+    alamat = st.text_input("Alamat")
+    submit = st.form_submit_button("Kirim")
+
+if submit:
+    st.success(f"Terima kasih {nama} telah mengirim data diri")
+    st.write(f"Nama: {nama}")
+    st.write(f"Alamat: {alamat}")
+    st.write(f"Umur: {umur}")
